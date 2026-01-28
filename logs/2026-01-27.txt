@@ -1,0 +1,7 @@
+DATE: 2026-01-27
+SYSTEMS: Linux, Windows, Python, MacOS, Brackets
+ISSUES: Writing my first program, this one to be exact
+IMPROVEMENT: Coding, establishing my deep learning cycle
+KNOWLEDGE: How to write my first real program, and be able to use it later when I'm more advanced
+LEADERSHIP: My girlfriend, I made her breakfast before work
+TIMETODAY: 4 hours
